@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أيوب | فيديوهات قصيرة ومونتاج</title>
+  <meta name="description" content="أيوب، مغربي عايش ف الشينوا. تصوير، مونتاج وترجمة بالعربية والإنجليزية والصينية.">
+  <meta property="og:title" content="Ayoub 尤布">
+  <meta property="og:image" content="images/hero.jpg">
+  <!-- الروابط بلا "/" ف الأول، باش يخدمو ف GitHub Pages -->
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- الفيديو والترجمة -->
+  <header class="hero">
+    <video id="video" muted loop playsinline preload="metadata" poster="images/hero.jpg" aria-hidden="true">
+      <source src="images/hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="bar">
+      <p class="name" dir="ltr">Ayoub <span lang="zh">尤布</span></p>
+      <button id="pause" class="pause" type="button">وقف الفيديو</button>
+    </div>
+
+    <div class="screen">
+      <p id="subtitle" class="subtitle">سلام، أنا أيوب</p>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" lang="ar" aria-pressed="true">الدارجة</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="zh" lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1 data-t="title">كنصور حياتي ف الشينوا، وكنترجمها بثلاثة ديال اللغات.</h1>
+      <p data-t="about">أنا مغربي عايش ف الشينوا. كنصور بالتيليفون، كنمونطي، وكنزيد الترجمة بالعربية والإنجليزية والصينية باش يفهمني كلشي.</p>
+    </section>
+
+    <!-- الخدمة ديالي -->
+    <section class="work" aria-labelledby="work-title">
+      <h2 id="work-title" data-t="work">فيديوهات درتهم</h2>
+
+      <article class="reel">
+        <img src="images/snow.jpg" width="720" height="1280" alt="أرنب ديال الثلج" data-alt="snowAlt">
+        <div>
+          <h3 data-t="snowTitle">طاح الثلج ف الجامعة</h3>
+          <p data-t="snowText">خرجنا بالليل ولقينا الملعب عامر برجال الثلج. 41 ثانية، مترجمة بثلاثة ديال اللغات.</p>
+          <a class="button" href="https://www.instagram.com/reel/DhI11QcyTA7/" data-t="watch">تفرج ف Instagram</a>
+        </div>
+      </article>
+
+      <article class="reel flip">
+        <img src="images/day.jpg" width="720" height="1280" alt="نهار ف الشينوا" data-alt="dayAlt" loading="lazy">
+        <div>
+          <h3 data-t="dayTitle">نهار ف الشينوا</h3>
+          <p data-t="dayText">ماتش، قراية، وكورة بالليل. نهار كامل من حياتي ف الجامعة.</p>
+          <a class="button" href="https://www.instagram.com/ayoub_chalbane/reel/DhGvL-4Bb7P/" data-t="watch">تفرج ف Instagram</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- قبل ومن بعد الترجمة -->
+    <section class="demo" aria-labelledby="demo-title">
+      <div>
+        <h2 id="demo-title" data-t="demo">من الصينية للعربية</h2>
+        <p data-t="demoText">كنترجم فيديوهات المنتجات الصينية، وكنكتب الترجمة فوق الفيديو. بدل اللغة وشوف الفرق.</p>
+        <div class="switch">
+          <button type="button" data-demo="zh" aria-pressed="true" data-t="before">قبل</button>
+          <button type="button" data-demo="ar" aria-pressed="false" data-t="after">من بعد</button>
+        </div>
+      </div>
+      <img id="lamp" src="images/lamp-zh.jpg" width="720" height="914" alt="لامبة ديال المكتب مع ترجمة ف الفيديو" data-alt="lampAlt" loading="lazy">
+    </section>
+  </main>
+
+  <!-- التواصل -->
+  <footer class="contact">
+    <h2 data-t="contact">عندك فيديو؟ صيفط ليا ميساج.</h2>
+    <ul>
+      <li><a href="https://www.instagram.com/ayoub_chalbane/">Instagram <bdi>@ayoub_chalbane</bdi></a></li>
+      <li><span data-t="douyin">Douyin، قلب على الرقم</span> <bdi class="number">69311762777</bdi></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
